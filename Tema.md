@@ -12,12 +12,16 @@ Para personalizar un tema debemos seguir los siguientes pasos:
 2. Cambiamos el nombre del tema y extendemos de **material design 3**. El atributo **parent** significa que extiendes de ese tema y heredas su personalización. Como nombres elegimos **AppTheme**.
 ```
 <resources>
+   <style name="Base.AppTheme" parent="Theme.Material3.Light.NoActionBar">
+      ...
+   </style>
    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
       ...
    </style>
 </resources>
 ```
 Elegimos la opción `NoActionBar` porque crearemos nuestra propia `AppBar`.
+Creamos un `Base.AppTheme` para meter los colores por defecto del tema. En el style `AppTheme` meteremos los estilos personalizados.
 
 2. Abrimos el fichero **AndroidManifest.xml** y añadimos el nombre de nuestro tema al atributo theme de la etiqueta `<application>`.
 
@@ -45,7 +49,11 @@ Elegimos la opción `NoActionBar` porque crearemos nuestra propia `AppBar`.
 
 El tema elegido es el light por defecto y en el night tiene el mismo theme pero hereda de Dark: 
 ```
-<style name="AppTheme" parent="Theme.Material3.Dark.NoActionBar">
+<style name="Base.AppTheme" parent="Theme.Material3.Dark.NoActionBar">
+   ...
+</style>
+
+<style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
    ...
 </style>
 ```
