@@ -49,3 +49,5 @@ El tema elegido es el light por defecto y en el night tiene el mismo theme pero 
    ...
 </style>
 ```
+
+# Añadir colores personalizados
